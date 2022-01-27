@@ -68,3 +68,4 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |Hold the load||process completion|
 |Grip load||Maintaining them in sequence| 
 
+<img src=""left" height="48" width="48" >
