@@ -30,13 +30,13 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |3|Machine should be user friendly|
 |4|It should accurately load and unload tablet box|
 
-1.4**|Sl.no|Constraints|**
+1.4|Sl.no|Constraints|
 |1|Machine should be less weighted|
 |2|Dimensions 3*3*3 ft|
 |3|Machine should be durable|
 |4|Machine should work for 3-4hrs continuously|
 
-1.5**|Sl.no|Functions|
+1.5|Sl.no|Functions|
 |1|Load and unload boxes|
 |2|Adding tablets in specific box|
 |3|Indicate that material has een loaded and unloaded by means of sound or light|
@@ -60,7 +60,7 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |Interface unit|
 |Casing|
 
-  ****#2.2 Funtion tree****
+  ****#2.3 Funtion tree****
          |Automatic loading and unloading machine|
                       
 |loading|Working|Indications
@@ -68,4 +68,3 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |Hold the load||process completion|
 |Grip load||Maintaining them in sequence| 
 
-<img src=""left" height="48" width="48" >
