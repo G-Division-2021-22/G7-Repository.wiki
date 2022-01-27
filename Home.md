@@ -4,8 +4,11 @@
 Automated loading systems are built to speed up a standard process that happens in every production.A completely loading and unloading process entails one or more autoloading docks and unloading docks.
 ##Need statement;
 Automatic loading and unloading machine: In ARP company there is a need of loading and unloading of without much intervention of human.
-1.1 Question and answers
+
+**1.1 Question and answers**
+
 |Sl.No|Questions|Answer|Objective/Function/Constraint|
+|-----|---------|------|-----------------------------|
 |1|Should the machine be automatic or manual?|The manchine should be semiautomatic|Objective|
 |2|What should be price?|Machine should cost effective and feasible|Objective|
 |3|What addition features should we add to the machine?|The machine should make alerting sound|Funtion|
