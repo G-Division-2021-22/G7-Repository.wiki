@@ -59,9 +59,9 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 
   ****#2.2 Funtion tree****
          |Automatic loading and unloading machine|
-                      |
-|loading|Working|Indications|Casing|
-|Sense the load|Adding|unloading the load|
-|Hold the load|||process completion|
-|Grip load|||Maintaining them in sequence| 
+                      
+|loading|Working|Indications
+|Sense the load|Adding label on load|unloading the load|
+|Hold the load||process completion|
+|Grip load||Maintaining them in sequence| 
 
