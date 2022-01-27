@@ -38,3 +38,22 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |2|Adding tablets in specific box|
 |3|Indicate that material has een loaded and unloaded by means of sound or light|
 |4|Detecting the box|
+ 
+ 2.1 Establishing Funtions
+
+|Sl.no|Functions|
+|1|Sense the load|
+|2|Hold the load|
+|3|and move the load to working section|
+|4|Stop the load|
+|5|And and a label on the load|
+|5|sense the label has been attached|
+|6|move the load to unloading section|
+|7|indicate process has be done|
+
+ 2.2 Sub system identified
+|Loading unit|
+|Working [labelling]|
+|Interface unit|
+|Casing|
+
