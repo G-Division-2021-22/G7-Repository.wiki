@@ -68,4 +68,5 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 
 **2.5 CONCEPT GENERATION**
 
-{{https://github.com/G-Division-2021-22/G7-Repository/blob/main/sketch.jfif?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/sketch.jfif?raw=true}}
+1.{{https://github.com/G-Division-2021-22/G7-Repository/blob/main/sketch.jfif?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/sketch.jfif?raw=true}}
+2.{{https://github.com/G-Division-2021-22/G7-Repository/blob/main/sketch%202.jfif?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/sketch%202.jfif?raw=true}}
