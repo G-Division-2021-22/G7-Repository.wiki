@@ -55,14 +55,8 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |7|indicate process has be done|
 
 2.2 FUNCTION TREE
+{{https://github.com/G-Division-2021-22/G7-Repository/blob/main/Slide1.JPG?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/Slide1.JPG?raw=true}}
 
-
- 2.4 Sub system identified
-|Loading unit|
-|Working [labelling]|
-|Interface unit|
-|Casing|
-
- FUNCTION TREE
-
+2.3 FUNCTIONING CLUSTERING
+ 
 
