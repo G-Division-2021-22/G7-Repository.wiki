@@ -54,17 +54,15 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |6|move the load to unloading section|
 |7|indicate process has be done|
 
- 2.2 Sub system identified
+2.2 FUNCTION TREE
+
+
+ 2.4 Sub system identified
 |Loading unit|
 |Working [labelling]|
 |Interface unit|
 |Casing|
 
-  ****#2.3 Funtion tree****
-         |Automatic loading and unloading machine|
-                      
-|loading|Working|Indications
-|Sense the load|Adding label on load|unloading the load|
-|Hold the load||process completion|
-|Grip load||Maintaining them in sequence| 
+ FUNCTION TREE
+
 
