@@ -1,8 +1,8 @@
 |SI NO|NAME|ROLL NO|DIVSION|BRANCH|HOBBIES|
-|1|Sharat kurle|21|G|Civil|Playing,reading|
-|2|Shloke Ghorpade|29|G|Mechanical|Playing games,Reading|
-|3|Rashmi Jamadar|18|G|Civil|Reading Writing|
-|4|MohammedIfra Pathan|7|G|Chemical|PLaying,Writing|
+|1|Sharat kurle|21|G|Civil|Gaming|
+|2|Shloke Ghorpade|29|G|Mechanical|Photography|
+|3|Rashmi Jamadar|18|G|Civil|sketching|
+|4|MohammedIfra Pathan|7|G|Chemical|Gaming|
 
 
 |PHOTOS|
