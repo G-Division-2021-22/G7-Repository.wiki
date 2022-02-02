@@ -2,7 +2,7 @@
 **1.PROBLEM DEFINATION**
 
 Automated loading systems are built to speed up a standard process that happens in every production.A completely loading and unloading process entails one or more autoloading docks and unloading docks.
-##Need statement;
+#Need statement:
 Automatic loading and unloading machine: In ARP company there is a need of loading and unloading of without much intervention of human.
 
 **1.1 Question and answers**
@@ -28,13 +28,13 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |2|Machine should be portable|
 |3|Machine should be user friendly|
 |4|It should accurately load and unload tablet box|
-1.4
+1.4 **Constraints**
 |Sl|Constraints|
 |1|Machine should be less weighted|
 |2|Dimensions 3*3*3 ft|
 |3|Machine should be durable|
 |4|Machine should work for 3-4hrs continuously|
-1.5
+1.5**Establishing fuctions**
 |Sl|Functions|
 |1|Load and unload boxes|
 |2|Adding tablets in specific box|
@@ -56,7 +56,7 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 **2.2 FUNCTION TREE**
 {{https://github.com/G-Division-2021-22/G7-Repository/blob/main/Slide1.JPG?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/Slide1.JPG?raw=true}}
 
-**2.3 FUNCTIONING CLUSTERING**
+**2.3 FUNCTIONAL CLUSTERING**
 {{https://github.com/G-Division-2021-22/G7-Repository/blob/main/Slide2.JPG?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/Slide2.JPG?raw=true}}
  
 **2.4 SUB SYSTEMS IDENTIFIED**
@@ -71,3 +71,4 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 2.{{https://github.com/G-Division-2021-22/G7-Repository/blob/main/sketch%202.jfif?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/sketch%202.jfif?raw=true}}
 
 **2.6 MORPHOLOGY CHART**
+{{https://github.com/G-Division-2021-22/G7-Repository/blob/main/Morphology%20chart2.jpg?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/Morphology%20chart2.jpg?raw=true}}
