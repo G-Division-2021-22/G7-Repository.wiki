@@ -16,8 +16,8 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |6| Should the machine be user friendly?|Yes,the machine should be user friendly|Objective|
 |7| What should be the maximum weight of machine?|It should be around 8kgs|Constraint|
 |8| what should be the price of the machine|It should be around 8000rs|constraint|
-|9| what should be the size of the box of loading|15*7cm|
-|10|what should be the weight of the box|300gm|
+|9| what should be the size of the box of loading|15*7cm|Constraint|
+|10|what should be the weight of the box|300gm|Constraint|
 
 1.2** Basic survey and requirements**
 |Sl.no|Observation|Requirements|
@@ -42,6 +42,8 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |2|Dimensions 2*0.5*2ft|
 |3|Machine should be durable|
 |4|Price should be around 8000rs|
+|5|Box should be of 300gm of loading|
+|6|Size of the box 15*7cm|
 **1.4 Problem defination**
 |As per our client the machine should not be heavy its dimensions should be 3*3*3Ft and it should be durable which can withstand pressure or damage| 
 
