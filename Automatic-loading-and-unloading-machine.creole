@@ -22,7 +22,7 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |2|Cost|It should be feasible|
 |3|Material|It should be light weight|
 **1.2 Problem defination**
-|The machine should be easy to carry,it should not  be expensive,the material used should not weigh more|
+|The machine should be easy to carry,it should not  be expensive,the material used should not weigh more |
 
 1.3**Identifying clients objectives**
 |Sl.no|Objectives|
