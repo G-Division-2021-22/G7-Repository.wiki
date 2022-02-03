@@ -46,10 +46,12 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |1|Load and unload boxes|
 |2|Adding tablets in specific box|
 |3|Indicate that material has een loaded and unloaded by means of sound or light|
+|4|Detecting the box|
+
  1.5 Problem defination
 |The functions of our machine is firstly loading and unloading the boxes and adding the tablets in the specific box, most importantly indicating that the material as be loaded or unloaded by the means of sound of light|
  
-|4|Detecting the box|
+
  
  2.1** Establishing Funtions**
 
