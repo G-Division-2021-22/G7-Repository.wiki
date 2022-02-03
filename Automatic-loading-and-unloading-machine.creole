@@ -1,4 +1,6 @@
-Mentor name:-Ravi sir.
+**Mentor name:-Ravi sir.**
+
+
 **1.PROBLEM DEFINATION**
 
 Automated loading systems are built to speed up a standard process that happens in every production.A completely loading and unloading process entails one or more autoloading docks and unloading docks.
@@ -14,7 +16,7 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |4|What shape do you expect the machine should be in?|It should be 2*0.5*2Ft|Constraint|
 |5|Should the machine be portable or fixed?|Machine should be portable|Objective|
 |6| Should the machine be user friendly?|Yes,the machine should be user friendly|Objective|
-|7| What should be the maximum weight of machine?|It should be around 8kgs|Constraint|
+|7| What should be the maximum weight of machine?|It should be around 5kgs|Constraint|
 |8| what should be the price of the machine|It should be around 8000rs|constraint|
 |9| what should be the size of the box of loading|15*7cm|Constraint|
 |10|what should be the weight of the box|300gm|Constraint|
