@@ -12,7 +12,7 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |2|What should be price?|Machine should cost effective and feasible|Objective|
 |3|What addition features should we add to the machine?|The machine should make alerting sound|Funtion|
 |4|What shape do you expect the machine should be in?|It should be 3 X 3 X 3ft|Constraint|
-|5|Should the machine be portable or fixed?|Machine should be portable|Contraint|
+|5|Should the machine be portable or fixed?|Machine should be portable|Constraint|
 |6| Should the machine be user friendly?|Yes,the machine should be user friendly|Objective|
 |7| What should be the maximum weight of machine?|It should be around 8kgs|Constraint|
 
