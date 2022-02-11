@@ -98,3 +98,7 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 # It works fasters and more accurately than human workers
 
 **2.9 Disadvantages** 
+# Need an expert to operate
+#Need an constant monitoring
+#The fear of loss of jobs
+#Robots are not creative nor innovative
