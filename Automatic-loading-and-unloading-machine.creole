@@ -87,3 +87,14 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 
 **2.6 MORPHOLOGY CHART**
 |{{https://raw.githubusercontent.com/G-Division-2021-22/G7-Repository/14b73da6a4d77a3de9b1db31057143d102227e7c/New%20Microsoft%20Word%20Document-page0001.jpg|chart}}
+
+**2.7 SUMMARY**
+#The point is that to automate the placing goods or products onto the box. By automating the process it becomes more accurate, cost-effective.
+
+**2.8 Advantages**
+# Improves production capacity
+# It does not require breaks and can work the whole day
+# It does not get sick or call in absent
+# It works fasters and more accurately than human workers
+
+**2.9 Disadvantages** 
