@@ -6,10 +6,4 @@
 4.
 {{https://github.com/G-Division-2021-22/G7-Repository/blob/main/WhatsApp%20Image%202022-02-03%20at%204.35.24%20PM%20(1).jpeg?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/WhatsApp%20Image%202022-02-03%20at%204.35.24%20PM%20(1).jpeg?raw=true}}
 
-**2.6 Pugh Chart**
-|Design Objective|Design1|Design2|Design3|
-|Asthetics|+|+|+-|
-|Cost|+-|-+|+|
-|Maintance|+|+-|+|
-|Automatic|+|+|+|
-|Weight|9kgs|9kgs|7kgs|
+
