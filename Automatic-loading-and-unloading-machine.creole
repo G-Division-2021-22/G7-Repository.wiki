@@ -9,7 +9,7 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 
 **1.1 Question and answers**
 
-|Sl.No|Questions|Answer|Objective|Function|Constraint|
+|Sl.No|Questions|Answer|Objective\Function\Constraint|
 |1|Should the machine be automatic or semiautomatic?|The manchine should be semiautomatic|Objective|
 |2|What should be price?|Machine should be below 8000Rs|Constraint|
 |3|What addition features should we add to the machine?|The machine should make alerting sound|Funtion|
