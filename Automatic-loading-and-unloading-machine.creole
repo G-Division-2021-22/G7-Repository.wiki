@@ -86,7 +86,7 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |4.|Casing| 
 
 **2.6 MORPHOLOGY CHART**
-|{{https://raw.githubusercontent.com/G-Division-2021-22/G7-Repository/14b73da6a4d77a3de9b1db31057143d102227e7c/New%20Microsoft%20Word%20Document-page0001.jpg|chart}}
+|{{https://github.com/G-Division-2021-22/G7-Repository/blob/main/morphology%20chart-page0001.jpg?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/morphology%20chart-page0001.jpg?raw=true}}
 
 **2.7 SUMMARY**
 #The point is that to automate the placing goods or products onto the box. By automating the process it becomes more accurate, cost-effective.
