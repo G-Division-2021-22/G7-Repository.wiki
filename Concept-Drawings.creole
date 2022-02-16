@@ -9,4 +9,11 @@
 4.SHARATH
 |{{https://github.com/G-Division-2021-22/G7-Repository/blob/main/WhatsApp%20Image%202022-02-03%20at%204.35.24%20PM%20(1).jpeg?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/WhatsApp%20Image%202022-02-03%20at%204.35.24%20PM%20(1).jpeg?raw=true}}|
 
+**2.6 PUGH CHART**
+|DESIGN OBJECTIVES|WEIGHTAGE|RASHMI|SHLOK|SHARATH|MOHAMMEDIFRA|
+|ASTHETICS|6|+|+|+|+|
+|COST|8|+-|+-|+|+-|
+|SAFETY|7|+|+|+|+|
+|MAINTANENCE|6|+|+-|+-|+-|
+|SEMIAUTOMATIC|8|+|+|+-|+
 
