@@ -14,7 +14,7 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |1|Should the machine be automatic or semiautomatic?|The manchine should be semiautomatic|Objective|
 |2|What should be price?|Machine should be below 8000Rs|Constraint|
 |3|What addition features should we add to the machine?|The machine should make alerting sound|Funtion|
-|4|What shape do you expect the machine should be in?|It should be 12*12*3Ft|Constraint|
+|4|What shape do you expect the machine should be in?|It should be 2*2*2ft|Constraint|
 |5|Should the machine be portable or fixed?|Machine should be portable|Objective|
 |6| Should the machine be user friendly?|Yes,the machine should be user friendly|Objective|
 |7| What should be the maximum weight of machine?|It should be around 5kgs|Constraint|
