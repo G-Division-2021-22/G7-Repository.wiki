@@ -4,6 +4,7 @@
 **1.PROBLEM DEFINATION**
 
 Automated loading systems are built to speed up a standard process that happens in every production.A completely loading and unloading process entails one or more autoloading docks and unloading docks.
+
 #Need statement:
 Automatic loading and unloading machine: In ARP company there is a need of loading and unloading of without much intervention of human.
 
