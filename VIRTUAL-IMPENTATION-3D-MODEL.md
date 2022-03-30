@@ -1,0 +1,2 @@
+**3D MODEL OF ROBOTIC ARM**
+![https://github.com/G-Division-2021-22/G7-Repository/blob/main/2022-03-30%20(2).jpg?raw=true](https://github.com/G-Division-2021-22/G7-Repository/blob/main/2022-03-30%20(2).jpg?raw=true)
