@@ -102,11 +102,7 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 # Improved efficiency and productivity 
 # Greater flexibility 
 # Material Handling
-# They are more reliable than humans
-# They don't complain
-# They can do the dirty work
-# They can do the dangerous work\
-# They can do the heavy lifting
+# They can do the dangerous work
 # They represent human progress
 # Flexibility to Accommodate Multiple Product Changes.
 # Improved Consistency.
