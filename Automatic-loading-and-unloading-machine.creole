@@ -108,11 +108,15 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 # They can do the dangerous work\
 # They can do the heavy lifting
 # They represent human progress
+# Flexibility to Accommodate Multiple Product Changes.
+# Improved Consistency.
+# Cost Efficiency.
+# Minimal Floor Space Requirements.
+# Completely Customizable.
 
 **2.9 DISADVANTAGES** 
 # Need an expert to operate
 # Need an constant monitoring
-# The fear of loss of jobs
 # Robots are not creative nor innovative
 # They need constant power
 # The perform relatively few tasks
