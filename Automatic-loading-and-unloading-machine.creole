@@ -86,10 +86,14 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 
 **2.6 MORPHOLOGY CHART**
 |{{https://github.com/G-Division-2021-22/G7-Repository/blob/main/S.WORD%20(3).jpg?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/S.WORD%20(3).jpg?raw=true}}
-**2.7 SUMMARY**
+
+**2.7 ACTUATORS,SENSORS,CONTROLLERS**
+{{https://github.com/G-Division-2021-22/G7-Repository/blob/main/actuators.cc.jpg?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/actuators.cc.jpg?raw=true}}
+
+**2.8 SUMMARY**
 #The point is that to automate the placing goods or products onto the box. By automating the process it becomes more accurate, cost-effective.
 
-**2.8 Advantages**
+**2.9 AdVANTAGES**
 # Improves production capacity
 # It does not require breaks and can work the whole day
 # It does not get sick or call in absent
@@ -105,7 +109,7 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 # They can do the heavy lifting
 # They represent human progress
 
-**2.9 Disadvantages** 
+**2.9 DISADVANTAGES** 
 # Need an expert to operate
 # Need an constant monitoring
 # The fear of loss of jobs
