@@ -17,14 +17,14 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |4|What dimension do you expect the machine should be in?|It should be 25*6cm|Constraint|
 |5|Should the machine be portable or fixed?|Machine should be portable|Objective|
 |6| Should the machine be user friendly?|Yes,the machine should be user friendly|Objective|
-|7| What should be the maximum weight of machine?|It should be around 2kgs|Constraint|
+|7| What should be the maximum weight of machine?|It should be around 1kg|Constraint|
 |8| How machine should work|power supply|Function|
 |9|what should be the weight of the box|50gm|Constraint|
 
 1.2** Basic survey and requirements**
 |Sl.no|Observation|Requirements|
-|1|Weight of machine|It should be easy to carry|
-|2|Cost|It should be feasible|
+|1|Weight of machine|It should be easy to carry(1kg)|
+|2|Cost|It should be feasible(around 4000)|
 |3|Material|It should be light weighted material|
 **1.2 Problem defination**
 |The machine should be easy to carry,it should not  be expensive,the material used should not weigh more |
