@@ -19,7 +19,7 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |6| Should the machine be user friendly?|Yes,the machine should be user friendly|Objective|
 |7| What should be the maximum weight of machine?|It should be around 4kgs|Constraint|
 |8| How machine should work|power supply|Function|
-|9|what should be the weight of the box|300gm|Constraint|
+|9|what should be the weight of the box|50gm|Constraint|
 
 1.2** Basic survey and requirements**
 |Sl.no|Observation|Requirements|
