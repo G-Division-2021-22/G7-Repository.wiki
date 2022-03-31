@@ -95,7 +95,6 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 **2.9 AdVANTAGES**
 # Improves production capacity
 # It does not require breaks and can work the whole day
-# It does not get sick or call in absent
 # It works fasters and more accurately than human workers
 # Enhanced precision
 # Improved efficiency and productivity 
