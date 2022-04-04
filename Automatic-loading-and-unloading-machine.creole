@@ -69,22 +69,22 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 **2.2 FUNCTION TREE**
 {{https://github.com/G-Division-2021-22/G7-Repository/blob/main/65941042-a98e5880-e447-11e9-98ec-2d3f414147a1%20(1).jpg?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/65941042-a98e5880-e447-11e9-98ec-2d3f414147a1%20(1).jpg?raw=true}}
  
-**2.4 SUB SYSTEMS IDENTIFIED**
+**2.3 SUB SYSTEMS IDENTIFIED**
 |1.|Loading unit|
 |2.|Working|
 |3.|Interface unit|
 |4.|Casing| 
 
-**2.6 MORPHOLOGY CHART**
+**2.4 MORPHOLOGY CHART**
 |{{https://github.com/G-Division-2021-22/G7-Repository/blob/main/2022-04-05%20(2).png?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/2022-04-05%20(2).png?raw=true}}
 
-**2.7 ACTUATORS,SENSORS,CONTROLLERS**
+**2.5 ACTUATORS,SENSORS,CONTROLLERS**
 {{https://github.com/G-Division-2021-22/G7-Repository/blob/main/actuators.cc.jpg?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/actuators.cc.jpg?raw=true}}
 
-**2.8 SUMMARY**
+**2.6 SUMMARY**
 #The point is that to automate the placing goods or products onto the box. By automating the process it becomes more accurate, cost-effective.
 
-**2.9 AdVANTAGES**
+**2.7 AdVANTAGES**
 # Improves production capacity
 # It does not require breaks and can work the whole day
 # It works fasters and more accurately than human workers
@@ -100,7 +100,7 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 # Minimal Floor Space Requirements.
 # Completely Customizable.
 
-**2.9 DISADVANTAGES** 
+**2.8 DISADVANTAGES** 
 # Need an expert to operate
 # Need an constant monitoring
 # Robots are not creative nor innovative
