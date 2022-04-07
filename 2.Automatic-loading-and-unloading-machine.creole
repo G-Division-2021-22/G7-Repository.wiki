@@ -2,8 +2,8 @@
 
 
 **1.PROBLEM DEFINATION**
+Automatic fork lift robot need to be designed and fabricated for heavy casting industry which robo should be affectively load the cast product and unload at inventory safely and also must be built automatic bluetooth control fork lift robot under the budget of 3500rs and robo must weigh maximum of 3kg and its capable to work continuiosly for an  half an hour size of robo maximum of 1ft*1ft. 
 
-Automated loading systems are built to speed up a standard process that happens in every production.A completely loading and unloading process entails one or more autoloading docks and unloading docks.
 
 #Need statement:
 Automatic loading and unloading machine: In ARP company there is a need of loading and unloading of without much intervention of human.
@@ -12,19 +12,19 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 
 |Sl.No|Questions|Answer|Objective\Function\Constraint|
 |1|Should the machine be automatic or semiautomatic?|The manchine should be semiautomatic|Objective|
-|2|What should be price?|Machine should be below 4000Rs|Constraint|
+|2|What should be price?|Machine should be below 3500Rs|Constraint|
 |3|Which type of machine do we need?|Loading and unloading of goods|Function|
 |4|It should be user friendly|Yes|Objective|
 |5|Portable or fixed|Portable|Objective|
 |6|How much it should lift?|around 10g|Constraint|
-|7|What should be weight of machine?|2kgs|Constraint|
+|7|What should be weight of machine?|3kgs|Constraint|
 |8|Ability to steer in all direction|Yes|Function|
-
+|9|Dimensions|1ft*1ft|Constraints|
 
 1.2** Basic survey and requirements**
 |Sl.no|Observation|Requirements|
-|1|Weight of machine|It should be easy to carry(2kg)|
-|2|Cost|It should be feasible(around 4000)|
+|1|Weight of machine|It should be easy to carry(3kg)|
+|2|Cost|It should be feasible(around 3500)|
 |3|Material|It should be light weighted material|
 **1.2 Problem defination**
 |The machine should be easy to carry,it should not  be expensive,the material used should not weigh more |
