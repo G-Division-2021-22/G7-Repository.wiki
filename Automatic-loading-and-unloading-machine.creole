@@ -75,8 +75,7 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |4.|Casing| 
 
 **2.4 MORPHOLOGY CHART**
-|{{https://github.com/G-Division-2021-22/G7-Repository/blob/main/2022-04-05%20(2).png?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/2022-04-05%20(2).png?raw=true}}
-
+|{{https://github.com/G-Division-2021-22/G7-Repository/blob/main/2022-04-07%20(4).jpg?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/2022-04-07%20(4).jpg?raw=true}}
 **2.5 ACTUATORS,SENSORS,CONTROLLERS**
 {{https://github.com/G-Division-2021-22/G7-Repository/blob/main/actuators.cc.jpg?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/actuators.cc.jpg?raw=true}}
 
