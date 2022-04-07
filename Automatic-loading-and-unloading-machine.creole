@@ -67,8 +67,7 @@ Automatic loading and unloading machine: In ARP company there is a need of loadi
 |4|Stop the load|
 
 **2.2 FUNCTION TREE**
-{{https://github.com/G-Division-2021-22/G7-Repository/blob/main/65941042-a98e5880-e447-11e9-98ec-2d3f414147a1%20(1).jpg?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/65941042-a98e5880-e447-11e9-98ec-2d3f414147a1%20(1).jpg?raw=true}}
- 
+{{https://github.com/G-Division-2021-22/G7-Repository/blob/main/2022-04-05%20(3).png?raw=true|https://github.com/G-Division-2021-22/G7-Repository/blob/main/2022-04-05%20(3).png?raw=true}}
 **2.3 SUB SYSTEMS IDENTIFIED**
 |1.|Loading unit|
 |2.|Working|
